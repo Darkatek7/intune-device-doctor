@@ -5,7 +5,7 @@
 # Konfiguration: VITE_*-Umgebungsvariablen beim Start (docker/40-mdm-doctor-config.sh schreibt
 # daraus config.js); bei einem eigenen Build zusätzlich die Werte aus .env.local im Bundle.
 # nginx ab 1.29.3 nötig (add_header_inherit in docker/nginx.conf); 1.30 ist die stabile Reihe.
-FROM nginx:1.30-alpine
+FROM nginx:1.31-alpine
 LABEL org.opencontainers.image.title="MDM Doctor" \
       org.opencontainers.image.description="Intune Device Troubleshooter (read-only)" \
       org.opencontainers.image.licenses="MIT"
